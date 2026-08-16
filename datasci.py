@@ -1,4 +1,4 @@
-# I’ve built a menu-driven expense tracker that takes user input, stores data, displays it, and calculates totals.
+# I’ve built a menu-driven expense tracker that takes user input, stores data, displays the stored data, calculates totals and also gives a simple user friendly analysis.
 expenses = []
 
 
